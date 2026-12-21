@@ -43,12 +43,12 @@ const SignUp = () => {
       <div className="flex flex-col items-center justify-center px-6 py-8 mx-auto md:h-screen lg:py-0">
         <img className="w-60 h-20 mr-2 mb-5" src={logo} alt="logo" />
 
-        <div className="w-full bg-white rounded-lg shadow dark:border md:mt-0 sm:max-w-md xl:p-0 dark:bg-gray-800 dark:border-gray-700">
+        <div className="w-full max-w-5xl mx-auto bg-white rounded-lg shadow dark:border xl:p-6 dark:bg-gray-800 dark:border-gray-700">
           <div className="p-6 space-y-4 md:space-y-6 sm:p-8">
             <h1 className="text-xl font-bold leading-tight tracking-tight text-gray-900 md:text-2xl dark:text-white">
               Sign up to account
             </h1>
-            <form className="space-y-4 md:space-y-6" onSubmit={handleSubmit}>
+            <form className="grid grid-cols-2 md:grid-cols-2 gap-6 p-6" onSubmit={handleSubmit}>
               <InputField
                 type="text"
                 name="name"
