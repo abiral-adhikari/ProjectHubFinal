@@ -63,7 +63,7 @@ const LogIn = () => {
               <p className="text-sm font-light text-gray-700 dark:text-gray-200">
                 Don’t have an account yet?{" "}
                 <a
-                  href="#"
+                  href="/signup"
                   className="font-medium text-primary-600 hover:underline dark:text-primary-500"
                 >
                   Sign up
